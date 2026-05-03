@@ -1,0 +1,12 @@
+anthropic
+openai-whisper
+pyaudio
+openwakeword
+numpy
+pyttsx3
+requests
+ddgs
+pypdf
+python-docx
+matplotlib
+youtube-transcript-api
